@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "updated": "2026-11-30",
+ "items": [
+  {
+   "id": "2026-11-30-due",
+   "date": "2026-11-30",
+   "important": true,
+   "title": "December GST dates: GSTR-1 (11th), GSTR-3B (20th), GSTR-9 (31st)",
+   "body": "Monthly filers: file GSTR-1 for November by 11 December and GSTR-3B by 20 December. Quarterly (QRMP) filers: pay November tax with PMT-06 by 25 December. Annual return GSTR-9 for FY 2025-26 is due on 31 December 2026.",
+   "url": "https://www.gst.gov.in",
+   "tr": {
+    "hi": {
+     "title": "दिसंबर की GST तारीखें: GSTR-1 (11), GSTR-3B (20), GSTR-9 (31)"
+    },
+    "ta": {
+     "title": "டிசம்பர் GST தேதிகள்: GSTR-1 (11), GSTR-3B (20), GSTR-9 (31)"
+    }
+   }
+  },
+  {
+   "id": "2026-11-25-rule20",
+   "date": "2026-11-25",
+   "title": "New rules for cancelling GST registration from 1 December 2026",
+   "body": "CBIC changed Rule 20 (Notification 08/2026-Central Tax, 25 Nov 2026). The procedure when you apply to cancel your own GST registration changes from 1 December 2026.",
+   "url": "https://cbic-gst.gov.in/central-tax-notifications.html"
+  },
+  {
+   "id": "2026-11-25-cancel-grounds",
+   "date": "2026-11-25",
+   "title": "Two more reasons the department can cancel a GST registration",
+   "body": "A CBIC correction (25 Nov 2026) adds two grounds: not doing business from the declared address, and issuing invoices without actually supplying goods or services. Keep your business address updated on the GST portal.",
+   "url": "https://cbic-gst.gov.in/central-tax-notifications.html"
+  },
+  {
+   "id": "2026-11-01-rates",
+   "date": "2026-11-01",
+   "title": "Some GST rates changed from 1 November 2026",
+   "body": "From 1 November 2026: retreaded tractor tyres 18% → 5%; psyllium seeds exempt; passenger transport and rental by electric vehicles at 5% (with conditions). The main slabs used in this app are the same. Check your item's rate if you sell these.",
+   "url": "https://cbic-gst.gov.in/central-tax-rate-notifications.html"
+  },
+  {
+   "id": "2026-11-01-discounts",
+   "date": "2026-11-01",
+   "title": "Discounts after sale: prior agreement no longer needed",
+   "body": "From 1 November 2026 (Notification 03/2026-Central Tax), a discount given after the sale can reduce GST value without an earlier written agreement, if the buyer reverses the matching input tax credit. Use a credit note for such discounts.",
+   "url": "https://cbic-gst.gov.in/central-tax-notifications.html"
+  },
+  {
+   "id": "2026-11-01-scrap",
+   "date": "2026-11-01",
+   "title": "Scrap and e-waste: reverse charge and 2% TDS",
+   "body": "From 1 November 2026, buying used cooking oil, plastic waste, tyre waste, scrap or e-waste from unregistered sellers comes under reverse charge. Registered buyers must deduct 2% TDS on such purchases above ₹2.5 lakh per contract and file GSTR-7 by the 10th.",
+   "url": "https://cbic-gst.gov.in/central-tax-rate-notifications.html"
+  }
+ ],
+ "due": []
+}
